@@ -48,7 +48,6 @@ open index.html
 - [x] Copy-to-clipboard for license text
 - [ ] License comparison view
 
-
 ## Changelog
 
 - **July 2026** — Added per-license template folders and linked them from the tool; made the commercial license agreement template project-agnostic
@@ -63,6 +62,10 @@ This project is dual licensed.
 - **Community Edition** — [GNU Affero General Public License v3 (AGPLv3)](LICENSE). Free to use, modify, and self-host. If you distribute a modified version or run it as a network service, you must make the corresponding source available.
 - **Commercial License** — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
 <!-- tbj:license:end -->
+
+See also the [commercial licence agreement template](COMMERCIAL-LICENSE-AGREEMENT-TEMPLATE.md).
+
+Contributing? See [CONTRIBUTING.md](CONTRIBUTING.md) and [CLA.md](CLA.md). Project name and branding usage is covered in [TRADEMARKS.md](TRADEMARKS.md).
 
 ---
 
