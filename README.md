@@ -30,6 +30,12 @@ License Finder is a single-file HTML tool that helps developers quickly identify
 |---|---|
 | Frontend | Single-file HTML |
 
+## Screenshots
+
+![License Finder quiz: question 1 of 6 with five answers and a scale from permissive to restricted](docs/screenshots/quiz.png)
+
+![License Finder results: MIT License as best fit, with a comparison row and copy and download buttons](docs/screenshots/results.png)
+
 ## Quick Start
 
 No install needed. Clone the repo and open the file:
